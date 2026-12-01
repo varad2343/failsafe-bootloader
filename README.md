@@ -1,5 +1,7 @@
 # Power-Fail-Safe A/B Bootloader
 
+![failsafe-bootloader technical overview](docs/figure.jpg)
+
 **Job profile: embedded firmware engineer**
 
 Firmware update logic in C for a Cortex-M0+ (STM32G0B1) that always leaves a bootable image, even if power is lost during any flash operation.
